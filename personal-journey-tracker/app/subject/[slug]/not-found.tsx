@@ -1,0 +1,34 @@
+import Link from "next/link"
+import { Button } from "@/components/ui/button"
+import { BookX, ArrowLeft } from "lucide-react"
+import { Navbar } from "@/components/landing/navbar"
+
+export default function SubjectNotFound() {
+  return (
+    <main className="relative min-h-screen bg-background">
+      <div className="fixed inset-0 -z-10 gradient-mesh grid-bg" />
+      <div className="scanlines" />
+
+      <Navbar />
+
+      <div className="pt-24 pb-16 px-4 flex items-center justify-center min-h-[80vh]">
+        <div className="text-center">
+          <div className="glass-card p-8 sm:p-12 max-w-lg mx-auto">
+            <BookX className="h-16 w-16 mx-auto mb-6 text-primary glow-icon" />
+
+            <h1 className="text-3xl font-bold font-mono mb-4 glow-text">Subject Not Found</h1>
+
+            <p className="mb-6 font-mono text-muted-foreground">This subject doesn't exist in the database yet.</p>
+
+            <Button asChild className="bg-primary hover:bg-primary/80 font-mono">
+              <Link href="/">
+                <ArrowLeft className="mr-2 h-4 w-4" />
+                Back to Home
+              </Link>
+            </Button>
+          </div>
+        </div>
+      </div>
+    </main>
+  )
+}
