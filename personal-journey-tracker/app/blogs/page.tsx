@@ -43,7 +43,7 @@ export default async function BlogsPage() {
           ) : (
             <div className="glass-card p-12 text-center">
               <BookOpen className="h-12 w-12 mx-auto mb-4 text-primary/50" />
-              <p className="text-muted-foreground font-mono">$ echo "No blogs yet. Start writing!"</p>
+              <p className="text-muted-foreground font-mono">$ echo &quot;No blogs yet. Start writing!&quot;</p>
             </div>
           )}
         </div>

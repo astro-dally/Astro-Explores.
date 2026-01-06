@@ -18,7 +18,7 @@ export default function SubjectNotFound() {
 
             <h1 className="text-3xl font-bold font-mono mb-4 glow-text">Subject Not Found</h1>
 
-            <p className="mb-6 font-mono text-muted-foreground">This subject doesn't exist in the database yet.</p>
+            <p className="text-muted-foreground mb-8">The subject you&apos;re looking for doesn&apos;t exist in the database yet.</p>
 
             <Button asChild className="bg-primary hover:bg-primary/80 font-mono">
               <Link href="/">

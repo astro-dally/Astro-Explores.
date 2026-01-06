@@ -15,7 +15,7 @@ export function VideosTab({ videos, subject }: VideosTabProps) {
     return (
       <div className="glass-card p-12 text-center">
         <Play className="h-12 w-12 mx-auto mb-4 text-primary/50" />
-        <p className="text-muted-foreground font-mono">$ echo "No videos yet. Start adding some!"</p>
+        <p className="text-muted-foreground font-mono">$ echo &quot;No videos yet. Start adding some!&quot;</p>
       </div>
     )
   }

@@ -36,7 +36,7 @@ export function FunZoneSection({ hobbies }: FunZoneSectionProps) {
             <span className="text-primary">cat</span> ./hobbies.txt
           </h2>
           <p className="text-base text-muted-foreground max-w-2xl mx-auto font-mono">
-            // Life is not just about code. Here is what keeps me balanced and inspired.
+            {'// Life is not just about code. Here is what keeps me balanced and inspired.'}
           </p>
         </div>
 
@@ -50,7 +50,7 @@ export function FunZoneSection({ hobbies }: FunZoneSectionProps) {
         ) : (
           <div className="text-center py-12 font-mono">
             <Palette className="h-12 w-12 mx-auto mb-4 text-primary/50" />
-            <p className="text-muted-foreground">$ echo "Hobbies coming soon..."</p>
+            <p className="text-muted-foreground">$ echo &quot;Hobbies coming soon...&quot;</p>
           </div>
         )}
       </div>

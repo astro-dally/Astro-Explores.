@@ -19,7 +19,7 @@ export function Footer({ profile }: FooterProps) {
             <span className="text-primary">ping</span> astroroot
           </h2>
           <p className="text-muted-foreground mb-8 max-w-md mx-auto font-mono">
-            // Always open to discussing tech, collaborating on projects, or just having a chat.
+            {'// Always open to discussing tech, collaborating on projects, or just having a chat.'}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             {profile?.email && (
@@ -74,7 +74,7 @@ export function Footer({ profile }: FooterProps) {
 
           {/* Copyright */}
           <p className="text-sm text-muted-foreground flex items-center gap-1 font-mono">
-            <span className="text-primary">//</span> Made with{" "}
+            <span className="text-primary">{'//'}</span> Made with{" "}
             <Heart className="h-3.5 w-3.5 text-red-500 fill-current" /> by astroroot
           </p>
         </div>

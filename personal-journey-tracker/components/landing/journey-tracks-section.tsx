@@ -36,7 +36,7 @@ export function JourneyTracksSection({ tracks }: JourneyTracksSectionProps) {
             <span className="text-primary">ls</span> ./learning_tracks
           </h2>
           <p className="text-base text-muted-foreground max-w-2xl mx-auto font-mono">
-            // Six domains I am conquering this year. Each track represents a skill tree in my tech journey.
+            {'// Six domains I am conquering this year. Each track represents a skill tree in my tech journey.'}
           </p>
         </div>
 
@@ -50,7 +50,7 @@ export function JourneyTracksSection({ tracks }: JourneyTracksSectionProps) {
         {tracks.length === 0 && (
           <div className="text-center py-12 font-mono">
             <Terminal className="h-12 w-12 mx-auto mb-4 text-primary/50" />
-            <p className="text-muted-foreground">$ echo "No tracks found"</p>
+            <p className="text-muted-foreground">$ echo &quot;No tracks found&quot;</p>
             <p className="text-primary text-sm mt-2">Add tracks from the admin panel</p>
           </div>
         )}
@@ -60,7 +60,7 @@ export function JourneyTracksSection({ tracks }: JourneyTracksSectionProps) {
 }
 
 function TrackCard({ track, index, totalTracks }: { track: LearningTrack; index: number; totalTracks: number }) {
-  const Icon = iconMap[track.icon] || Terminal
+  const Icon = (track.icon && iconMap[track.icon]) || Terminal
 
   return (
     <Link

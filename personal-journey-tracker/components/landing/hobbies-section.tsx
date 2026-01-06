@@ -30,7 +30,7 @@ export function HobbiesSection({ hobbies }: HobbiesSectionProps) {
           </div>
           <h2 className="text-4xl sm:text-5xl font-bold mb-4 glow-text">Beyond Code</h2>
           <p className="text-muted-foreground font-mono max-w-2xl mx-auto">
-            When I'm not hacking away at code, you'll find me doing these things.
+            When I&apos;m not hacking away at code, you&apos;ll find me doing these things.
           </p>
         </div>
 
@@ -43,8 +43,9 @@ export function HobbiesSection({ hobbies }: HobbiesSectionProps) {
           </div>
         ) : (
           <div className="glass-card p-12 text-center">
-            <p className="text-muted-foreground font-mono">$ echo "No hobbies documented yet"</p>
-          </div>
+            <p className="text-base text-muted-foreground max-w-2xl mx-auto font-mono">
+              {'//'} My hobbies and interests. What I do when I&apos;m not coding.
+            </p></div>
         )}
       </div>
     </section>

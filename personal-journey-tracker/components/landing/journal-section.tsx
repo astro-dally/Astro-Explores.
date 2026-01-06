@@ -26,7 +26,7 @@ export function JournalSection({ entries }: JournalSectionProps) {
         <div className="mx-auto max-w-7xl text-center font-mono">
           <FileText className="h-12 w-12 mx-auto mb-4 text-primary/50" />
           <h2 className="text-2xl font-bold mb-2 text-primary">$ tail -f ./journal.log</h2>
-          <p className="text-muted-foreground">// Waiting for entries...</p>
+          <p className="text-muted-foreground">{'// Waiting for entries...'}</p>
         </div>
       </section>
     )
@@ -49,7 +49,7 @@ export function JournalSection({ entries }: JournalSectionProps) {
               <span className="text-primary">tail</span> ./logs
             </h2>
             <p className="text-base text-muted-foreground max-w-2xl font-mono">
-              // My thoughts, learnings, and milestones documented as I go.
+              {'// My thoughts, learnings, and milestones documented as I go.'}
             </p>
           </div>
           <Button

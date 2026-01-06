@@ -20,7 +20,7 @@ export function ResourcesTab({ resources, subject }: ResourcesTabProps) {
     return (
       <div className="glass-card p-12 text-center">
         <Book className="h-12 w-12 mx-auto mb-4 text-primary/50" />
-        <p className="text-muted-foreground font-mono">$ echo "No resources yet. Add some learning materials!"</p>
+        <p className="text-muted-foreground font-mono">$ echo &quot;No resources yet. Add some learning materials!&quot;</p>
       </div>
     )
   }

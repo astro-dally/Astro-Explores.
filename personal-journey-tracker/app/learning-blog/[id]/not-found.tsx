@@ -18,9 +18,7 @@ export default function LearningBlogNotFound() {
 
             <h1 className="text-3xl font-bold font-mono mb-4 glow-text">Learning Blog Not Found</h1>
 
-            <p className="mb-6 font-mono text-muted-foreground">
-              This learning blog post doesn't exist or hasn't been published yet.
-            </p>
+            <p className="text-muted-foreground mb-8">The learning note you&apos;re looking for doesn&apos;t exist or has been moved.</p>
 
             <Button asChild className="bg-primary hover:bg-primary/80 font-mono">
               <Link href="/">

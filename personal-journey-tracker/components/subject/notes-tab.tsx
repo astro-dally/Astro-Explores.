@@ -21,7 +21,7 @@ export function NotesTab({ notes, subject }: NotesTabProps) {
     return (
       <div className="glass-card p-12 text-center">
         <StickyNote className="h-12 w-12 mx-auto mb-4 text-primary/50" />
-        <p className="text-muted-foreground font-mono">$ echo "No notes yet. Start taking notes!"</p>
+        <p className="text-muted-foreground font-mono">$ echo &quot;No notes yet. Start taking notes!&quot;</p>
       </div>
     )
   }

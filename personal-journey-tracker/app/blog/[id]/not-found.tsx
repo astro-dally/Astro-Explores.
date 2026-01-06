@@ -18,9 +18,7 @@ export default function BlogNotFound() {
 
             <h1 className="text-3xl font-bold font-mono mb-4 glow-text">Blog Not Found</h1>
 
-            <p className="mb-6 font-mono text-muted-foreground">
-              This blog post doesn't exist or hasn't been published yet.
-            </p>
+            <p className="text-muted-foreground mb-8">The blog post you&apos;re looking for doesn&apos;t exist or has been moved.</p>
 
             <Button asChild className="bg-primary hover:bg-primary/80 font-mono">
               <Link href="/blogs">

@@ -35,7 +35,7 @@ export function WatchingSection({ items }: WatchingSectionProps) {
           </div>
           <h2 className="text-4xl sm:text-5xl font-bold mb-4 glow-text">Watchlist</h2>
           <p className="text-muted-foreground font-mono max-w-2xl mx-auto">
-            Anime, series, and movies I'm watching. Because all code and no play makes a dull hacker.
+            Anime, series, and movies I&apos;m watching. Because all code and no play makes a dull hacker.
           </p>
         </div>
 
@@ -84,7 +84,7 @@ export function WatchingSection({ items }: WatchingSectionProps) {
         {items.length === 0 && (
           <div className="glass-card p-12 text-center">
             <Film className="h-12 w-12 mx-auto mb-4 text-primary/50" />
-            <p className="text-muted-foreground font-mono">$ echo "Watchlist empty. Add some shows!"</p>
+            <p className="text-muted-foreground font-mono">$ echo &quot;Watchlist empty. Add some shows!&quot;</p>
           </div>
         )}
       </div>

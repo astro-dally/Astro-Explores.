@@ -16,7 +16,7 @@ export default function NotFound() {
 
           <div className="mb-6 font-mono text-muted-foreground">
             <p className="text-xl mb-2">$ Error: Resource not found</p>
-            <p className="text-sm">The page you're looking for doesn't exist in the database.</p>
+            <p className="text-sm">The page you&apos;re looking for doesn&apos;t exist in the database.</p>
           </div>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -12,7 +12,7 @@ export function BlogsTab({ blogs, subject }: BlogsTabProps) {
     return (
       <div className="glass-card p-12 text-center">
         <FileText className="h-12 w-12 mx-auto mb-4 text-primary/50" />
-        <p className="text-muted-foreground font-mono">$ echo "No blogs yet. Document your learnings!"</p>
+        <p className="text-muted-foreground font-mono">$ echo &quot;No blogs yet. Document your learnings!&quot;</p>
       </div>
     )
   }

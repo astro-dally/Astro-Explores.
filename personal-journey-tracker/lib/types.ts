@@ -122,3 +122,16 @@ export interface Hobby {
   sort_order: number | null
   created_at: string
 }
+
+export interface LearningTrack extends Subject {
+  progress: number
+}
+
+export interface JourneyEntry extends DailyLog {
+  is_milestone?: boolean
+  learning_tracks?: { name: string } | null
+  content?: string
+  tags?: string[]
+}
+
+export type WatchingItem = WatchlistItem

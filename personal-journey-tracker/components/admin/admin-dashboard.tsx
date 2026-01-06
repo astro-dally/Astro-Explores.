@@ -39,7 +39,7 @@ export function AdminDashboard({ profile, tracks, entries, watching, hobbies }: 
                   <Settings className="h-4 w-4" />
                 </div>
                 <span className="font-bold font-mono">
-                  <span className="text-muted-foreground">$</span> <span className="text-primary">sudo</span> admin
+                  <p className="text-muted-foreground font-mono">$ echo &quot;No blogs yet. Start writing!&quot;</p>sudo admin
                 </span>
               </div>
             </div>
@@ -110,7 +110,7 @@ export function AdminDashboard({ profile, tracks, entries, watching, hobbies }: 
               <CardHeader>
                 <CardTitle className="font-mono text-primary">$ whoami</CardTitle>
                 <CardDescription className="font-mono">
-                  // Update your personal information and social links.
+                  {'// Update your personal information and social links.'}
                 </CardDescription>
               </CardHeader>
               <CardContent>
