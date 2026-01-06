@@ -114,6 +114,7 @@ export interface WatchlistItem {
 }
 
 export interface Hobby {
+  icon: any
   id: string
   name: string
   category: string
